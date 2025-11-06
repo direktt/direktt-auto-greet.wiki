@@ -2,7 +2,7 @@
 
 Our plugins require php 8.0.X or higher installed on your server.
 
-You can check your PHP version through the wp-admin panel, in **Tools > Site Health panel**. 
+You can check your PHP version through the wp-admin panel, in **Tools > Site Health panel**.  
 Click the **‘Info’** tab, and then the **‘Server’** dropdown.
 
 If you have any doubts, or need additional assistance with the PHP version, please consult your hosting provider for further information about the php version you are running on your server.
